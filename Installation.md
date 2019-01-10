@@ -1,0 +1,1 @@
+PyRod was tested on Linux only!
