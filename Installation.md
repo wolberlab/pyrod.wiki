@@ -29,4 +29,4 @@ or
 `conda create -n pyrod mdanalysis nglview python=3.6`
 
 ### Create alias for your bash
-`echo 'alias pyrod="python ~/pyrod/pyrod.py"' >> ~/.bashrc`
+`echo 'alias pyrod="python3 ~/pyrod/pyrod.py"' >> ~/.bashrc`
