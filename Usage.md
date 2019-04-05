@@ -17,6 +17,7 @@ PyRod uses config files located in pyrod/configs to get all necessary parameters
 e.g.
 
 `bash` (if not in a bash shell yet)
+
 `source activate pyrod` (load conda environment with installed dependencies)
 
 ## Run PyRod Job
