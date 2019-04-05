@@ -1,10 +1,15 @@
 PyRod can write pharmacophores in a pdb-like format, that is readable by most visualization softwares and may be used to translate pharmacophores into formats not supported by PyRod. 
 
 Format:
+
     ------------------------------------------------------------------------------
+
                    0   1 2   3           4       5       6     7     8
+
     ------------------------------------------------------------------------------
+
     ATOM      1    C  hi M   1      11.579  13.109  10.857  2.00  1.00           X
+
     ATOM      2    C  pi M   2      11.579  13.109  10.857  1.50  1.00           X
     ATOM      3    C  ni M   3      11.579  13.109  10.857  1.50  0.57           X
     ATOM      4    C  ai M   4      11.579  13.109  10.857  1.50  1.00           X
