@@ -10,8 +10,6 @@ Then you can use the RMSD trajectory tool to align the protein. In the helper di
 
 # Using PyRod
 
-PyRod uses config files located in pyrod/configs to get all necessary parameters for each job.
-
 ## Prepare Environment
 
 e.g.
@@ -21,6 +19,8 @@ e.g.
 `source activate pyrod` (load conda environment with installed dependencies)
 
 ## Run PyRod Job
+
+PyRod uses config files located in pyrod/configs to get all necessary parameters for each job.
 
 `pyrod config.cfg`
 
