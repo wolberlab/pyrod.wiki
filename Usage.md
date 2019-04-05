@@ -1,6 +1,6 @@
 PyRod analyzes the protein environment of water molecules in molecular dynamics simulations to characterize the binding pocket of proteins. An extensive review on the importance of water molecules in ligand binding can be found [here](https://pubs.acs.org/doi/10.1021/acs.jmedchem.7b00057).
 
-# Input data
+# Input Data
 
 MD simulations can be generated with your favorite MD simulation package. PyRod supports the four major force fields OPLS, GROMACS, AMBER and CHARMM. Also the water model is up to you. Using replicas is strongly recommended ([importance of replicas paper](https://pubs.acs.org/doi/10.1021/acs.jctc.8b00391)). After simulation you need to prepare the MD simulation, i.e. centering the protein in the water box and aligning the protein. VMD allows for both by first running the following command in the Tk console:
 
@@ -12,7 +12,7 @@ Then you can use the RMSD trajectory tool to align the protein. In the helper di
 
 PyRod uses config files located in pyrod/configs to get all necessary parameters for each job.
 
-## Prepare environment
+## Prepare Environment
 
 e.g.
 
@@ -55,7 +55,7 @@ Run jobs for trajectory analysis and pharmacophore generation together.
 
 Generate a combinatorial pharmacophore library based on an input pharmacophore. LigandScout pharmacophores can be automatically analyzed with ROC statistics using the library_roc_analysis_LS.py script located in pyrod/helper.
 
-## dMIF excess
+## dMIF Excess
 
 Generate dMIF excess maps to investigate the effect of e.g. mutations on to the binding pocket charactersitics.
 
