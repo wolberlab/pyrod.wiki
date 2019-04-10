@@ -6,7 +6,9 @@ MD simulations can be generated with your favorite MD simulation package. PyRod 
 
 `pbc wrap -centersel protein -center com -compound res -all`
 
-Then you can use the RMSD trajectory tool to align the protein. In the helper directory are files to automate this procedure.
+Then you can use the RMSD trajectory tool to align the protein. 
+
+In the helper directory are files to automate this procedure for MD Simulations with Desmond or OpenMM and processing with VMD.
 
 ### Using PyRod
 
@@ -26,7 +28,7 @@ PyRod uses config files located in pyrod/configs to get all necessary parameters
 
 ### PyRod Components
 
-Each component can be used with the provided config files.There is alos a trajectory pharmacophore combo config file for running multiple components at once. Each config file is supposed to be self-explanatory. Please create an issue if you find it hard to understand a certain config file. 
+Each component can be used with the provided config files. There is also a trajectory pharmacophore combo config file for running multiple components at once. Each config file is supposed to be self-explanatory. Please create an issue if you find it hard to understand a certain config file. 
 
 **Test Grid**
 
