@@ -41,7 +41,8 @@ Legend:
               ha - single hydrogen bond acceptor,
               hd2 - double hydrogen bond donor,
               ha2 - double hydrogen bond acceptor,
-              hda - mixed hydrogen bond donor/acceptor)
+              hda - mixed hydrogen bond donor/acceptor
+              ev - exclusion volume)
     2 - flag (O - optional, 
               M - mandatory)
     3 - id
