@@ -50,4 +50,4 @@ Legend:
     5 - y coordinate
     6 - z coordinate
     7 - tolerance
-    8 - score
+    8 - weight
