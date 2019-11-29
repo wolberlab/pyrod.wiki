@@ -48,7 +48,7 @@ Generate features for later pharmacophore generation based on feature dMIFs.
 
 **Pharmacophore**
 
-Join exclusion volumes and features to generate a pharmacophore with all features and a pharmacophore with best features within each feature class.
+Join exclusion volumes and features to generate a super pharmacophore with all generated features and exclusion volumes.
 
 **Trajectory Pharmacophore Combo**
 
