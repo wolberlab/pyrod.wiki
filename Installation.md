@@ -6,7 +6,7 @@ Open a new terminal and clone this repository
 `git clone https://github.com/schallerdavid/pyrod.git ~/pyrod`
 
 ### Install dependencies
-PyRod is written in python 3.6 and uses MDAnalysis (>= 0.19.0, is shipped with NumPy and SciPy), NumPy and SciPy. NGLView (>=1.1.8) can be used to visualize dmifs. All dependencies can be easily installed using pip:
+PyRod is written in python 3.8 and uses MDAnalysis (>= 0.19.0, is shipped with NumPy and SciPy), NumPy and SciPy. NGLView (>=1.1.8) can be used to visualize dmifs. All dependencies can be easily installed using pip:
 
 `pip3 install --upgrade MDAnalysis`
 
@@ -22,11 +22,11 @@ You can also use conda to install all dependencies:
 
 `conda config --add conda-forge`
 
-`conda create -n pyrod mdanalysis python=3.6`
+`conda create -n pyrod mdanalysis python=3.8
 
 or
 
-`conda create -n pyrod mdanalysis nglview python=3.6`
+`conda create -n pyrod mdanalysis nglview python=3.8
 
 ### Create alias for your bash
 `echo 'alias pyrod="python3 ~/pyrod/pyrod.py"' >> ~/.bashrc`
